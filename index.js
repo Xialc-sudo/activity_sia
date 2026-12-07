@@ -1,5 +1,6 @@
 
 const express = require('express');
+const db = require('./config/db');
 
 const app = express();
 const PORT = 3000;
